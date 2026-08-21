@@ -1,0 +1,222 @@
+{
+  "students": [
+    {
+      "name": "Yashwanth",
+      "age": 21,
+      "course": "MERN",
+      "isPresent": true,
+      "marks": 88,
+      "location": "Hyderabad",
+      "image": "https://i.pravatar.cc/150?img=11",
+      "description": "Full-stack web development using MongoDB, Express, React and Node.js. Focuses on building modern and scalable web applications.",
+      "id": "djXbpzyYb20"
+    },
+    {
+      "name": "Shiva B",
+      "course": "React",
+      "marks": "90",
+      "location": "Karimnagar",
+      "isPresent": false,
+      "age": 21,
+      "id": "cL9vX3pD72N"
+    },
+    {
+      "name": "Sagar",
+      "age": 22,
+      "course": "SQL",
+      "isPresent": true,
+      "marks": 93,
+      "location": "Khammam",
+      "image": "https://i.pravatar.cc/150?img=17",
+      "description": "Database management using SQL with practical knowledge of queries, joins and data manipulation. Focuses on designing efficient database solutions.",
+      "id": "fU7pL3xA29V"
+    },
+    {
+      "name": "Ganesh",
+      "age": 23,
+      "course": "C",
+      "isPresent": true,
+      "marks": 89,
+      "location": "Nellore",
+      "image": "https://i.pravatar.cc/150?img=20",
+      "description": "C programming with a focus on fundamentals, memory management and problem solving. Develops a strong foundation in programming concepts.",
+      "id": "iP3xV7mQ95D"
+    },
+    {
+      "name": "Harika h",
+      "course": "React",
+      "marks": 82,
+      "location": "Warangal",
+      "isPresent": true,
+      "age": 21,
+      "id": "mQ7sT3xP68B"
+    },
+    {
+      "name": "Sneha",
+      "age": 20,
+      "course": "SQL",
+      "isPresent": true,
+      "marks": 92,
+      "location": "Guntur",
+      "image": "https://i.pravatar.cc/150?img=46",
+      "description": "Database development using SQL and relational database concepts. Practices complex queries, joins and efficient data management.",
+      "id": "oV8mD4qX51F"
+    },
+    {
+      "name": "Lakshmi",
+      "age": 22,
+      "course": "Django",
+      "isPresent": true,
+      "marks": 85,
+      "location": "Rajahmundry",
+      "image": "https://i.pravatar.cc/150?img=43",
+      "description": "Python web development using Django framework. Builds database-driven applications with structured backend architecture.",
+      "id": "pT6zN9sK32H"
+    },
+    {
+      "name": "Meghana",
+      "age": 21,
+      "course": "AWS",
+      "isPresent": false,
+      "marks": 80,
+      "location": "Nalgonda",
+      "image": "https://i.pravatar.cc/150?img=41",
+      "description": "Cloud computing and AWS fundamentals with an interest in deployment and cloud infrastructure. Learns scalable cloud-based solutions.",
+      "id": "qX4rM7vB86J"
+    },
+    {
+      "name": "Aishwarya",
+      "age": 23,
+      "course": "React",
+      "isPresent": true,
+      "marks": 88,
+      "location": "Adilabad",
+      "image": "https://i.pravatar.cc/150?img=42",
+      "description": "React-based frontend development with modern JavaScript and component design. Builds responsive and user-friendly web interfaces.",
+      "id": "sK3nV8xQ64P"
+    },
+    {
+      "name": "Saikumar",
+      "age": 23,
+      "course": "Node",
+      "isPresent": true,
+      "marks": 79,
+      "location": "Guntur",
+      "image": "https://i.pravatar.cc/150?img=15",
+      "description": "Backend development using Node.js and Express. Works with REST APIs, server-side logic and database integration.",
+      "id": "AUY4j9B_8p8"
+    },
+    {
+      "name": "Snehith",
+      "age": 22,
+      "course": "Java",
+      "isPresent": true,
+      "marks": 91,
+      "location": "Warangal",
+      "image": "https://i.pravatar.cc/150?img=12",
+      "description": "Java programming with object-oriented concepts, collections and backend development. Focuses on writing reliable and maintainable applications.",
+      "id": "6pd6fGwNwQ4"
+    },
+    {
+      "name": "Prabhakar",
+      "age": 20,
+      "course": "Python",
+      "isPresent": false,
+      "marks": 76,
+      "location": "Vijayawada",
+      "image": "https://i.pravatar.cc/150?img=13",
+      "description": "Python programming with a focus on problem solving, automation and application development. Practices clean and efficient coding techniques.",
+      "id": "jKoZaZE1zxI"
+    },
+    {
+      "name": "Sravan",
+      "age": 20,
+      "course": "AWS",
+      "isPresent": false,
+      "marks": 74,
+      "location": "Tirupati",
+      "image": "https://i.pravatar.cc/150?img=19",
+      "description": "Cloud computing with Amazon Web Services. Learns cloud infrastructure, deployment and scalable application hosting.",
+      "id": "t1MKNhQ4kZE"
+    },
+    {
+      "name": "Kavya",
+      "age": 20,
+      "course": "C++",
+      "isPresent": true,
+      "marks": 94,
+      "location": "Suryapet",
+      "image": "https://i.pravatar.cc/150?img=40",
+      "description": "C++ programming with data structures and algorithms. Focuses on developing optimized solutions and improving problem-solving skills.",
+      "id": "iaeNxFzH45A"
+    },
+    {
+      "name": "Basheer",
+      "age": 21,
+      "course": "Django",
+      "isPresent": true,
+      "marks": 81,
+      "location": "Kurnool",
+      "image": "https://i.pravatar.cc/150?img=18",
+      "description": "Web development using Python and Django. Builds backend applications with database connectivity and secure API functionality.",
+      "id": "IO1wmmCXfrY"
+    },
+    {
+      "name": "Charan",
+      "age": 20,
+      "course": "C++",
+      "isPresent": false,
+      "marks": 87,
+      "location": "Nizamabad",
+      "image": "https://i.pravatar.cc/150?img=16",
+      "description": "C++ programming with a strong focus on data structures and algorithms. Practices efficient solutions for programming problems.",
+      "id": "UUzyZbXy7js"
+    },
+    {
+      "name": "Ananya",
+      "age": 21,
+      "course": "MERN",
+      "isPresent": true,
+      "marks": 95,
+      "location": "Hyderabad",
+      "image": "https://i.pravatar.cc/150?img=47",
+      "description": "Full-stack development using the MERN stack. Creates responsive web applications with modern frontend and backend technologies.",
+      "id": "cM7xFvX6dJQ"
+    },
+    {
+      "name": "Keerthana",
+      "age": 22,
+      "course": "Python",
+      "isPresent": true,
+      "marks": 90,
+      "location": "Hyderabad",
+      "image": "https://i.pravatar.cc/150?img=49",
+      "description": "Python development with applications in automation and data processing. Practices logical problem solving and clean programming techniques.",
+      "id": "Etgspd2I-zQ"
+    },
+    {
+      "name": "Priya",
+      "age": 20,
+      "course": "Java",
+      "isPresent": false,
+      "marks": 86,
+      "location": "Visakhapatnam",
+      "image": "https://i.pravatar.cc/150?img=48",
+      "description": "Java development with object-oriented programming and backend fundamentals. Focuses on building structured and efficient applications.",
+      "id": "bj8PaTfL8AU"
+    },
+    {
+      "name": "Divya",
+      "age": 23,
+      "course": "Node",
+      "isPresent": false,
+      "marks": 78,
+      "location": "Vijayawada",
+      "image": "https://i.pravatar.cc/150?img=45",
+      "description": "Backend development using Node.js and Express. Works with REST APIs, authentication and database communication.",
+      "id": "PNhQEKNXgXo"
+    }
+  ],
+  "deletedStudents": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
